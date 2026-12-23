@@ -1,9 +1,9 @@
-# Checkpoint Bot Assistant
+# Checkpoint Bot Assistant - Easier Xbox Chat
 
-**Join Destiny 2 checkpoint bots from your Xbox without a physical keyboard.**
+**Join Destiny 2 checkpoint bots and chat with other guardians from your Xbox without a physical keyboard.**
 
 A Raspberry Pi Zero W plugs into your Xbox and acts as a USB keyboard. Open
-the Pi's web page on your phone, tablet, or computer, choose a checkpoint, and
+the Pi's web page on your phone, tablet, or computer, send messages or choose a checkpoint, and
 tap **Join checkpoint**. The Pi opens Destiny's text chat, types the bot's
 `/join` command, and submits it for you.
 
@@ -22,6 +22,10 @@ from the same page. No keyboard needs to be connected to the Xbox.
 
 This is an independent hobby project, not affiliated with Bungie, Xbox,
 Raspberry Pi, or D2Checkpoint. It does not provide or host the checkpoint bots.
+
+## Screenshots
+
+![CheckpointBot_Assistant](images/Guardian Chat.png)
 
 ## Prerequisites
 
