@@ -25,7 +25,7 @@ Raspberry Pi, or D2Checkpoint. It does not provide or host the checkpoint bots.
 
 ## Screenshots
 
-![CheckpointBot_Assistant](images/Guardian Chat.png)
+![CheckpointBot_Assistant](images/Guardian_Chat.png)
 
 ## Prerequisites
 
