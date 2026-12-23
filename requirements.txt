@@ -1,0 +1,3 @@
+# For local development/tests; the Pi installer uses Debian packages instead.
+Flask>=3.0,<4
+waitress>=3.0,<4

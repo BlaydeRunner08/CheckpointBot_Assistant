@@ -1,0 +1,12 @@
+[Unit]
+Description=Checkpoint Bot Assistant USB keyboard gadget
+After=systemd-modules-load.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/cba-usb-keyboard
+RemainAfterExit=yes
+TimeoutStartSec=30
+
+[Install]
+WantedBy=multi-user.target
